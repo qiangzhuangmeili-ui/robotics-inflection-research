@@ -58,7 +58,13 @@ def main() -> int:
           and r03_acc.get("decision") == "ACCEPTED_WITH_LIMITS",
           f"ev={len(ev)} ho={len(ho)} scen={len(scen)}")
 
-    # V02: Same-day 2026-10-23 prices & arithmetic recomputation for all 12 scenario rows
+    # V02: Same-day 2026-10-23 prices, exact PDF OCF facts & arithmetic recomputation for all 12 scenario rows
+    expected_ocf = {
+        "SZ:300607": 146918388.43,
+        "SZ:002472": 1111585788.77,
+        "BJ:920593": 50987725.86,
+        "SZ:002979": -51525866.57,
+    }
     arith_bad = []
     for r in scen:
         sid = r["security_id"]
@@ -68,6 +74,9 @@ def main() -> int:
         e_rev = float(r["fy2026e_rev_cny_assumption"])
         e_np = float(r["fy2026e_deducted_np_cny_assumption"])
         fy25_np = float(r["fy2025_deducted_np_cny_fact"])
+        ocf = float(r["anchor_ocf_cny_fact"])
+        if abs(ocf - expected_ocf[sid]) > 0.005:
+            arith_bad.append(f"{sid}:ocf")
         if r["price_as_of_date"] != "2026-10-23" or abs(px - prices["securities"][sid]["close"]) > 1e-6:
             arith_bad.append(f"{sid}:price")
         if abs(mcap - round(px * sh, 2)) > 0.02:

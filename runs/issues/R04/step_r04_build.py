@@ -122,8 +122,8 @@ COMPANY_FACTS = {
         "anchor_rev_cny": 196311538.02,
         "anchor_np_cny": 17738404.16,
         "anchor_deducted_np_cny": 15979504.20,
-        "anchor_ocf_cny": 50987784.00,
-        "anchor_source": "DOC-AD06545817CDD238 (2026H1 p8/p11; OCF取自R01已验收M08=2.8744反核约5,099万)",
+        "anchor_ocf_cny": 50987725.86,
+        "anchor_source": "DOC-AD06545817CDD238 (2026H1 p8 主要会计数据 / p40 合并现金流量表直取)",
         "valuation_scope_basis": "剔除赛仑特并表(2025-12起)一次性增厚后的集团内生与直流电机混合分部口径（研究阶段的无框/空心杯/丝杠严禁单列营收）",
         "scenarios": [
             {
