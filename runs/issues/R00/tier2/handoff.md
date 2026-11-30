@@ -1,12 +1,12 @@
 # R00（#44）TIER_2 全部 40 家零红灯新面孔批量业务核验交接说明（#65–#72）
 
-- 计划版本：`20261026_collection_first_v2`；知识截止日：`2026-10-25`；固定重跑时间：`2026-11-28T01:10:00+08:00`
+- 计划版本：`20261026_collection_first_v2`；知识截止日：`2026-10-25`；固定重跑时间：`2026-11-30T21:19:00+08:00`
 - 覆盖范围：S08 冻结 `TIER_2_CLEAN_NO_QUALITY_TRIGGER` 全部 **40 家**（27×H1 + 13×9M），拆 8 个固定 5 家子卡（`#65`–`#72`），本机 93/93 份官方 PDF 逐页原文抽取 + 豆包 CLI (`person-deepseek-v4-pro-ga-260813`) 核验 + 主管直核分产品收入表复核。
 - 复核性质：`SELF_CHECK`（待 Codex 干净树独立复核）；`R04_released=false`、`#53 OPEN` 未触碰。
 
 ## 1. 复现命令
 ```powershell
-$env:R00_T2_FIXED_NOW='2026-11-28T01:10:00+08:00'; py runs/issues/R00/tier2/step_r00_tier2_build.py; py runs/issues/R00/tier2/step_r00_tier2_verify.py
+$env:R00_T2_FIXED_NOW='2026-11-30T21:19:00+08:00'; py runs/issues/R00/tier2/step_r00_tier2_build.py; py runs/issues/R00/tier2/step_r00_tier2_verify.py
 ```
 
 ## 2. 40 家分流统计（仅研究排包，非投资建议）

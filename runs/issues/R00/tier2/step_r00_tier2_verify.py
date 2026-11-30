@@ -79,22 +79,34 @@ def main() -> int:
           adv == c["advance_to_r01"] and hold == c["observe_hold"] and defer == c["observe_defer"] and (adv + hold + defer == 40),
           f"adv={adv} hold={hold} defer={defer}")
 
-    # V04: 100% verbatim quote verification against local official PDF physical pages (when local PDFs present)
+    # V04: 100% verbatim quote verification against local official PDF physical pages (STRICT: FAIL if PDFs missing)
     doc_files = {}
     ci_path = ROOT / "runs/collection/collection_index.csv"
+    pdf_root_env = os.environ.get("R00_T2_PDF_ROOT", "").strip()
     if ci_path.exists():
         for r in load_csv(ci_path):
-            if r["document_id"] and r["local_file"] and pathlib.Path(r["local_file"]).exists():
-                doc_files[r["document_id"]] = r["local_file"]
-    if pymupdf is not None and doc_files:
+            if r["document_id"] and r["local_file"]:
+                cand = pathlib.Path(r["local_file"])
+                if not cand.is_absolute():
+                    cand = ROOT / cand
+                if not cand.exists() and pdf_root_env:
+                    alt = pathlib.Path(pdf_root_env) / pathlib.Path(r["local_file"]).name
+                    if alt.exists():
+                        cand = alt
+                if cand.exists():
+                    doc_files[r["document_id"]] = str(cand)
+    if pymupdf is None:
+        check("V04", "PDF 实证校验（需 PyMuPDF 与本地官方 PDF，无本地 PDF 禁止静默通过）", False, "PyMuPDF not installed")
+    else:
         cache = {}
         mismatches = []
+        missing_pdfs = []
         for q in quotes:
             did = q["doc_id"]
             pno = int(q["physical_page"])
             qt = re.sub(r"\s+", "", q["verbatim_quote"])
             if did not in doc_files:
-                mismatches.append(f"{q['security_id']}:{did}:NO_LOCAL_PDF")
+                missing_pdfs.append(f"{q['security_id']}:{did}")
                 continue
             key = (did, pno)
             if key not in cache:
@@ -103,13 +115,9 @@ def main() -> int:
                 doc.close()
             if not qt or qt not in cache[key]:
                 mismatches.append(f"{q['security_id']}:{did}:p{pno}")
-        check("V04", f"全部 {len(quotes)} 条引文在本地官方 PDF 对应 1-based 物理页 100% 逐字命中",
-              len(mismatches) == 0 and len(quotes) >= 80,
-              f"mismatches={mismatches[:5]}")
-    else:
-        check("V04", "全部引文具非空 doc_id/物理页/短引文（无本地 PDF 时做结构校验）",
-              len(quotes) >= 80 and all(q["doc_id"] and int(q["physical_page"]) >= 1 and q["verbatim_quote"].strip() for q in quotes),
-              f"quotes={len(quotes)}")
+        check("V04", f"PDF 实证校验：全部 {len(quotes)} 条引文在本地官方 PDF 对应 1-based 物理页 100% 逐字命中（缺 PDF 强制 FAIL）",
+              len(missing_pdfs) == 0 and len(mismatches) == 0 and len(quotes) >= 80,
+              f"missing_pdfs={len(missing_pdfs)} {missing_pdfs[:3]} mismatches={mismatches[:5]}")
 
     # V05: No trade advice or target prices
     forbidden = ["强烈推荐", "买入评级", "目标价"]

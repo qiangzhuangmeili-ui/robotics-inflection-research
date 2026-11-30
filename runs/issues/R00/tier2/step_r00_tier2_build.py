@@ -38,6 +38,7 @@ OVERRIDES = {
         "anchor_robot_related_line": "智能机器人（独立单列）：2026H1 19,391,968.45元（同比+346.10%，毛利率17.25%/+1.39pp，半年报p25）",
         "routing_recommendation": "ADVANCE_TO_R01",
         "one_sentence_summary": "主业直接单列“智能机器人”分部，FY25 4,531.42万元，2026H1 1,939.20万元（同比+346.10%、毛利率17.25%），体量偏小但口径清晰，建议进R01财务归因。",
+        "key_unknowns_and_limits": "年报p27与半年报p25已单列“智能机器人”产品收入（4,531.42万元/1,939.20万元）、收入占比及毛利率（17.25%）；当前未知项限定为：巡检/操作/具身机器人等细分品类拆分，以及并表主体/子公司层面的机器人收入与盈亏明细（UNKNOWN）。",
         "extra_quotes": [
             {"doc_id": "DOC-91FDB2269446C0B6", "physical_page": 27, "topic": "FY25分产品单列", "verbatim_quote": "智能机器人"},
             {"doc_id": "DOC-1286C41EA4C5DE43", "physical_page": 25, "topic": "2026H1分产品单列", "verbatim_quote": "19,391,968.4"},
@@ -71,6 +72,12 @@ OVERRIDES = {
         "anchor_robot_related_line": "9M未拆；2026H1液态包装设备6.17亿元（半年报p13），无机器人独立收入披露",
         "routing_recommendation": "OBSERVE_HOLD",
         "one_sentence_summary": "直核年报p20/半年报p13分产品表确认公司99.72%收入属液态包装行业，机器人装箱/码垛机仅作为饮料包装整线配套设备嵌入、未单列收入，审慎降级为OBSERVE_HOLD。",
+    },
+    "SZ:002664": {
+        "anchor_robot_related_line": "9M未单列机器人对外收入；三季报p4-5披露全资子公司浙江大行科技拟向控股子公司鸿辉智能机器人出售存货及固定资产，公告金额1,596.19万元（属拟议内部资产交易，交割与对外机器人收入待证实）",
+        "routing_recommendation": "OBSERVE_HOLD",
+        "one_sentence_summary": "主业为汽车/电动车电机定转子，已布局机器人关节电机及控股子公司鸿辉智能机器人；三季报p4-5披露浙江大行科技拟向鸿辉智能机器人出售存货及固定资产（1,596.19万元），系拟议内部交易，交割及机器人对外收入均待证实，维持OBSERVE_HOLD。",
+        "key_unknowns_and_limits": "年报/半年报/三季报均未单列机器人关节电机对外销售收入（UNKNOWN）；三季报p4-5所列1,596.19万元系浙江大行科技拟向控股子公司鸿辉智能机器人出售存货及固定资产的拟议交易，非对外机器人收入，交割进展及对外量产收入均待证实。",
     },
 }
 
