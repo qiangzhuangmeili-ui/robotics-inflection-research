@@ -1,0 +1,51 @@
+{
+  "artifact": "R04_SELF_CHECK_REVIEW",
+  "issue_key": "R04",
+  "issue_number": 48,
+  "child_issues": [
+    73,
+    74
+  ],
+  "plan_version": "20261026_collection_first_v2",
+  "reviewed_on": "2026-11-30",
+  "review_nature": "SELF_CHECK",
+  "decision": "SELF_CHECK_PASS_WITH_LIMITS",
+  "anomalies": [],
+  "checks_summary": "4/4 PASS",
+  "checks": [
+    {
+      "id": "C01",
+      "name": "4 家带限制评估 + 2 家 HOLD 完整对应 R03 6 家，每批 <= 3 家且 H1/9M 严格分离",
+      "result": "PASS",
+      "detail": "disp=6 scen=12 assump=20"
+    },
+    {
+      "id": "C02",
+      "name": "4 家全部采用同日 2026-10-23 不复权收盘价与 PDF 实证总股本",
+      "result": "PASS",
+      "detail": "price_date=2026-10-23"
+    },
+    {
+      "id": "C03",
+      "name": "事实与情景假设明确分离，全部 12 条情景可复算",
+      "result": "PASS",
+      "detail": "12_scenarios_recomputable"
+    },
+    {
+      "id": "C04",
+      "name": "全部 6 份上游输入文件存在",
+      "result": "PASS",
+      "detail": "inputs=6"
+    }
+  ],
+  "counts": {
+    "r03_total": 6,
+    "evaluated_companies": 4,
+    "held_out_companies": 2,
+    "scenarios_total": 12,
+    "assumptions_registered": 20
+  },
+  "price_as_of_date": "2026-10-23",
+  "issue_53_touched": false,
+  "issue_53_status": "OPEN"
+}
