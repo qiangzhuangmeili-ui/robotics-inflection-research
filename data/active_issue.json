@@ -1,30 +1,32 @@
 {
   "plan_version": "20261026_collection_first_v2",
-  "active_issue_number": 44,
-  "active_issue_key": "R00",
-  "executor": "Antigravity + Doubao CLI (person-deepseek-v4-pro-ga-260813)",
+  "active_issue_number": null,
+  "active_issue_key": null,
+  "executor": null,
   "started_at": "2026-11-28T00:42:00+08:00",
-  "status": "IN_PROGRESS",
-  "claim_note": "用户拍板选择路线 B：暂缓 R04，先对 S08 冻结 TIER_2 全部 40 家零红灯新面孔开展 R00 批量业务核验（8 个固定 5 家子卡 #65–#72）。本机 93/93 份官方 PDF 已全量在盘，采用本地全文页码抽取 + 豆包 DeepSeek V4 Pro 逐家核验 + Codex 独立复核。",
+  "status": "IDLE_AWAITING_USER_RELEASE",
+  "claim_note": "R00 (#44) TIER_2 全部 40 家（#65–#72）已于 2026-11-30 通过 Codex R1 干净 worktree 独立验收（ACCEPTED_WITH_LIMITS，commit b4db6c9）。新晋 3 家 ADVANCE_TO_R01（申昊科技、华中数控、瑞鹄模具），27 家 OBSERVE_HOLD，10 家 OBSERVE_DEFER。单卡锁已释放，等待用户拍板下一步。",
   "last_completed": {
-    "issue_key": "R03",
-    "issue_number": 47,
+    "issue_key": "R00_TIER2",
+    "issue_number": 44,
     "child_issues": [
-      63,
-      64
-    ],
-    "batches": [
-      "R03_BATCH_01",
-      "R03_BATCH_02"
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
     ],
     "decision": "ACCEPTED_WITH_LIMITS",
-    "review_file": "runs/issues/R03/acceptance_r03_20261128.json",
+    "review_file": "runs/issues/R00/tier2/acceptance_r00_tier2_20261130.json",
     "reviewer": "Codex (gpt-6.2-sol low, danger-full-access)",
-    "reviewed_commit": "cb5ac70a3eb86ebaf61147961d43232c2cef9a97",
-    "manifest_root_digest": "764f6ce1e386332fa2c304c70a625d51eba1b6125627476642bb1cd7cf27f15d",
-    "companies_evaluated": 6,
-    "ready_for_r04_with_limits": 4,
-    "hold_quality_or_scope": 2
+    "reviewed_commit": "b4db6c99a1ea4bb117ceeb7a6b0c60bd6f6f8cbf",
+    "companies_verified": 40,
+    "advance_to_r01": 3,
+    "observe_hold": 27,
+    "observe_defer": 10
   },
   "input_baseline_after_p06": {
     "PROJECT_STATE.json": "updated_by_p06",
@@ -578,7 +580,7 @@
   },
   "self_check_version": "V21",
   "report_to_codex": "runs/issues/S00/errata_20261111_v5/report_to_codex_round24.md",
-  "updated_at": "2026-11-28T00:42:00+08:00",
+  "updated_at": "2026-11-30T21:24:00+08:00",
   "self_check": {
     "version": "V21",
     "canonical": "runs/issues/S00/errata_20261111_v5/review.json#checks",

@@ -1,0 +1,80 @@
+{
+  "artifact": "R00_TIER2_INDEPENDENT_ACCEPTANCE",
+  "issue_key": "R00",
+  "issue_number": 44,
+  "tier": "TIER_2_CLEAN_NO_QUALITY_TRIGGER",
+  "child_issues": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "batches": [
+    "R00_T2_BATCH_01",
+    "R00_T2_BATCH_02",
+    "R00_T2_BATCH_03",
+    "R00_T2_BATCH_04",
+    "R00_T2_BATCH_05",
+    "R00_T2_BATCH_06",
+    "R00_T2_BATCH_07",
+    "R00_T2_BATCH_08"
+  ],
+  "plan_version": "20261026_collection_first_v2",
+  "reviewed_on": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "executor": "Antigravity + Doubao CLI (historical batch run; Doubao CLI auto-invocation stopped per user instruction)",
+  "orchestrator": "Antigravity",
+  "reviewer": "Codex (gpt-6.2-sol low, user-authorized --sandbox danger-full-access)",
+  "review_nature": "INDEPENDENT_REVIEW",
+  "decision": "ACCEPTED_WITH_LIMITS",
+  "R00_TIER2_completed": true,
+  "companies_verified_count": 40,
+  "knowledge_as_of": "2026-10-25",
+  "reviewed_version": {
+    "round": "R1",
+    "commit": "b4db6c99a1ea4bb117ceeb7a6b0c60bd6f6f8cbf",
+    "online_main_at_review": "b4db6c99a1ea4bb117ceeb7a6b0c60bd6f6f8cbf",
+    "manifest_root_digest": "f7e2861d0223a3c5e2265c38ca931569017e11a90370ba8aac93a96737f36103",
+    "fixed_replay_time": "2026-11-30T21:19:00+08:00",
+    "prior_r0_review_record_md": "runs/issues/R00/tier2/codex_review_tier2_20261130.md",
+    "review_record_md": "runs/issues/R00/tier2/codex_review_tier2_r1_20261130.md"
+  },
+  "verified": {
+    "clean_worktree_replay": {
+      "verifier": "Codex",
+      "missing_pdf_strict_block": "V04 FAIL (7/8 PASS, exit 1)",
+      "pdf_sha256_matched": "58/58",
+      "verbatim_quotes_matched": "98/98",
+      "verify_reproduced": "8/8 PASS, anomalies=0",
+      "dirty_files_after_replay": 0,
+      "negative_test": "Single-byte tamper on Shenhao annual report p11 quote -> V04/V06/V08 FAIL, exit 1; restored clean",
+      "worktree_cleaned": true
+    },
+    "counts": {
+      "companies_total": 40,
+      "h1_anchor": 27,
+      "m9_anchor": 13,
+      "advance_to_r01": 3,
+      "observe_hold": 27,
+      "observe_defer": 10
+    },
+    "r0_defects_closed": [
+      "Shenhao (SZ:300853): key_unknowns_and_limits acknowledges standalone product disclosure (FY25 4,531.42万 / H1 1,939.20万 / GM 17.25%) and scopes unknowns to sub-category and subsidiary breakdown.",
+      "Xinzhi (SZ:002664): Q3 p4-5 clarifies proposed internal asset sale (1,596.19万) from Zhejiang Daxing to Honghui Intelligent Robotics; closing and external robotics revenue remain unverified.",
+      "V04 verifier: removed silent structural fallback; missing PDFs or PyMuPDF now strictly FAIL."
+    ]
+  },
+  "advance_to_r01_companies": [
+    "SZ:300853 申昊科技",
+    "SZ:300161 华中数控",
+    "SZ:002997 瑞鹄模具"
+  ],
+  "online_control": {
+    "release_R04": false,
+    "issue_53_touched": false
+  }
+}
