@@ -1,0 +1,64 @@
+{
+  "artifact": "R04_INDEPENDENT_ACCEPTANCE",
+  "issue_key": "R04",
+  "issue_number": 48,
+  "child_issues": [
+    73,
+    74
+  ],
+  "batches": [
+    "R04_BATCH_01",
+    "R04_BATCH_02"
+  ],
+  "plan_version": "20261026_collection_first_v2",
+  "reviewed_on": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "executor": "Antigravity",
+  "orchestrator": "Antigravity",
+  "reviewer": "Codex (gpt-6.2-sol low, user-authorized --sandbox danger-full-access)",
+  "review_nature": "INDEPENDENT_REVIEW",
+  "decision": "ACCEPTED_WITH_LIMITS",
+  "R04_completed": true,
+  "first_full_loop_closed": true,
+  "knowledge_as_of": "2026-10-25",
+  "price_as_of_date": "2026-10-23",
+  "reviewed_version": {
+    "round": "R1",
+    "commit": "22eb9811e672028fbb38198b6f5ff11029035c01",
+    "online_main_at_review": "22eb9811e672028fbb38198b6f5ff11029035c01",
+    "manifest_root_digest": "0a023693268e93cfa3c88a5f951e074abc9ef3d1ed90a519ac378e0bb46b1deb",
+    "fixed_replay_time": "2026-11-30T21:37:00+08:00",
+    "prior_r0_review_record_md": "runs/issues/R04/codex_review_r04_20261130.md",
+    "review_record_md": "runs/issues/R04/codex_review_r04_r1_20261130.md"
+  },
+  "verified": {
+    "clean_worktree_replay": {
+      "verifier": "Codex",
+      "verify_reproduced": "7/7 PASS, anomalies=0",
+      "dirty_files_after_replay": 0,
+      "valuation_cells_recomputed": "12 scenarios x 5 metrics = 60/60 exact match",
+      "pdf_balance_sheet_shares_verified": "4/4 exact match",
+      "pdf_ocf_facts_verified": "4/4 exact match (including Dingzhi H1 p40 50,987,725.86)",
+      "negative_test": "Tampered Dingzhi BEAR OCF 50987725.86 -> 50987784.00 -> V02 FAIL (arith_bad=['BJ:920593:ocf']), exit 1; restored clean",
+      "worktree_cleaned": true
+    },
+    "counts": {
+      "r03_total": 6,
+      "evaluated_companies": 4,
+      "held_out_companies": 2,
+      "scenarios_total": 12,
+      "assumptions_registered": 20
+    },
+    "r0_defect_closed": "Corrected Dingzhi (BJ:920593) anchor_ocf_cny_fact from back-calculated 50,987,784.00 to exact H1 PDF p40 figure 50,987,725.86 CNY and enforced exact OCF checks in V02."
+  },
+  "limits": [
+    "Scenario valuation and sensitivity only; NO target prices, NO buy/sell advice, NO return promises.",
+    "All 4 companies lack standalone pure-robot-body revenue at their anchor periods (UNKNOWN); scenarios use group or disclosed mixed-segment bases.",
+    "Same-day unadjusted closing prices use archived 2026-10-23 Eastmoney snapshot; share counts reflect anchor-period balance sheets (intervening share changes between anchor date and 2026-10-23 not checked).",
+    "Leisai (SZ:002979) remains bound by RH04 working-capital & cash-conversion constraints; Estun (SZ:002747) and Tianzhun (SH:688003) remain HOLD.",
+    "#53 remains OPEN and untouched."
+  ],
+  "online_control": {
+    "issue_53_touched": false
+  }
+}
