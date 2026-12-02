@@ -4,8 +4,8 @@
   "active_issue_key": null,
   "executor": null,
   "started_at": "2026-11-30T21:31:00+08:00",
-  "status": "IDLE_TIER2_3CO_CLOSED_READY_FOR_TIER3",
-  "claim_note": "TIER_2 新晋 3 家（申昊科技/华中数控/瑞鹄模具）已完成 R01(#45, Codex ACCEPTED_WITH_LIMITS, commit 36286a9) -> R03(#47, 瑞鹄模具 Codex R1 ACCEPTED_WITH_LIMITS, commit 4e3e989)：申昊/华中数控在 R01 归入 R03_OBSERVE_OR_DEFER，瑞鹄模具在 R03 裁定 HOLD_UNTIL_QUALITY_OR_SCOPE_CLARIFIED，无新增标的进入 R04（既有 R04 4 家保持不变）。单卡锁空闲，#53 保持 OPEN。",
+  "status": "IDLE_R00_TIER3_T1_ACCEPTED",
+  "claim_note": "R00 TIER_3 首批 10 家（T1a 5 + T1b 5）本机直核已通过 Codex R1 干净 worktree 独立验收（ACCEPTED_WITH_LIMITS，commit aa1ef9a，22/22 引文 PDF 物理页实证命中）：2 家晋级 ADVANCE_TO_R01（SZ:300503 昊志机电、SZ:301510 固高科技，均带 RH04 现金流风险）、5 家 OBSERVE_HOLD、3 家 OBSERVE_DEFER。单卡锁空闲，#53 保持 OPEN。",
   "last_completed": {
     "issue_key": "R04",
     "issue_number": 48,
@@ -28,9 +28,9 @@
     "runs/issues/P06/archive_routing.csv": "d26ee51dcde6d9a01aae2b206fabd189fbed96fcfa8c5d870049a173b30dba12",
     "runs/issues/P06/transfer_receipt_schema.json": "09ad3dd66a32fc804fdea5213d5250522392fa30d7d18996bb1b95b2937b2a7f"
   },
-  "next_recommended_issue_number": 44,
-  "next_recommended_issue_key": "R00_TIER3",
-  "next_recommended_reason": "TIER_2 新晋 3 家已通过 R01->R03 独立验收收口（0 家新增入 R04）。下一步建议推进 TIER_3 零积分初扫筛出的 T1a+T1b（10 家分产品表直接命中机器人/核心运控）深核。",
+  "next_recommended_issue_number": 45,
+  "next_recommended_issue_key": "R01_TIER3_2CO",
+  "next_recommended_reason": "可立即将 TIER_3 新晋 2 家核心标的（昊志机电、固高科技）并入 R01->R03->R04，或继续排查 TIER_3 T2a（29 家）精选标的。",
   "open_followups_from_p06": [
     "Drive 无 API 凭据：目录只能 RECORDED_NOT_REVERIFIED、配额 UNKNOWN、VERIFIED 路径未跑通真实闭环。",
     "季度报告字节数 UNMEASURED，容量表留空；P07 至少跑 1 个季度槽。",
@@ -573,7 +573,7 @@
   },
   "self_check_version": "V21",
   "report_to_codex": "runs/issues/S00/errata_20261111_v5/report_to_codex_round24.md",
-  "updated_at": "2026-12-02T09:12:00+08:00",
+  "updated_at": "2026-12-02T13:13:00+08:00",
   "self_check": {
     "version": "V21",
     "canonical": "runs/issues/S00/errata_20261111_v5/review.json#checks",
@@ -1267,6 +1267,29 @@
     "ready_for_r04": [],
     "held_out": [
       "SZ:002997"
+    ]
+  },
+  "r00_tier3_t1_acceptance": {
+    "issue_key": "R00_TIER3_T1",
+    "parent_issue_number": 44,
+    "decision": "ACCEPTED_WITH_LIMITS",
+    "reviewed_commit": "aa1ef9ac22212086e06049e2e82f625219baa9a5",
+    "acceptance_file": "runs/issues/R00/tier3_t1/acceptance_r00_t3_t1_20261202.json",
+    "advance_to_r01": [
+      "SZ:300503",
+      "SZ:301510"
+    ],
+    "observe_hold": [
+      "SZ:300823",
+      "SZ:002380",
+      "SZ:301005",
+      "SZ:300802",
+      "SZ:300353"
+    ],
+    "observe_defer": [
+      "SH:688475",
+      "SZ:002337",
+      "SZ:301598"
     ]
   }
 }
