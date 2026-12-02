@@ -105,7 +105,7 @@ def main() -> int:
     hold = sum(1 for r in reg if r.get("routing_recommendation") == "OBSERVE_HOLD")
     defer = sum(1 for r in reg if r.get("routing_recommendation") == "OBSERVE_DEFER")
     v03_ok = adv == review.get("advance_to_r01") and hold == review.get("observe_hold") and defer == review.get("observe_defer") and adv + hold + defer == 10
-    check("V03", "分流计数(ADV=2/HOLD=4/DEFER=4)与 register/review 一致", v03_ok, f"adv={adv} hold={hold} defer={defer}")
+    check("V03", f"分流计数(ADV={adv}/HOLD={hold}/DEFER={defer})与 register/review 一致", v03_ok, f"adv={adv} hold={hold} defer={defer}")
 
     # V04: Live PyMuPDF verbatim physical-page quote verification (FAIL if PDF missing or quote absent)
     pdf_missing = []
@@ -128,8 +128,8 @@ def main() -> int:
         needle = re.sub(r"\s+", "", excerpt)
         if not needle or needle not in txt:
             quote_miss.append(f"{q.get('quote_id')}:p.{pno}:{excerpt}")
-    v04_ok = len(quotes) == 20 and not pdf_missing and not quote_miss
-    check("V04", f"20/20 引文在盘官方 PDF 物理页逐字实证命中(缺原件强制 FAIL)", v04_ok,
+    v04_ok = len(quotes) == 22 and not pdf_missing and not quote_miss
+    check("V04", f"22/22 引文在盘官方 PDF 物理页逐字实证命中(缺原件强制 FAIL)", v04_ok,
           f"n={len(quotes)} missing={pdf_missing} miss={quote_miss}")
 
     # V05: Manifest SHA-256, root digest, pure LF, no BOM

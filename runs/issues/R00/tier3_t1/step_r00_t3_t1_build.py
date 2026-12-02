@@ -56,9 +56,9 @@ COMPANIES = [
         "robot_revenue_separately_disclosed": "YES",
         "fy2025_robot_related_line": "智能服务机器人113,705,479.62元(占1.93%,-31.48%,毛利率8.65%/-5.93pp)，年报p35",
         "anchor_robot_related_line": "9M三季报未拆产品；9M总营收46.51亿(+8.34%)、扣非6.05亿(+54.73%)但OCF转负至-1.35亿，三季报p1",
-        "s05_risk_summary": "触发RH04(M08=-0.220，9M OCF -1.35亿)、RH02待核；主业为智能家居摄像机与云平台服务",
+        "s05_risk_summary": "触发RH04(M08=-0.220，9M OCF -1.35亿)、RH02待核；9M三季报未拆分产品利润贡献",
         "routing_recommendation": "OBSERVE_DEFER",
-        "one_sentence_summary": "智能服务机器人虽独立单列，但FY25仅占营收1.93%、同比大降31.48%且毛利率跌至8.65%，9M盈利增长由摄像机/云平台驱动且触发RH04现金流转负，归入OBSERVE_DEFER。",
+        "one_sentence_summary": "智能服务机器人虽独立单列，但FY25仅占营收1.93%、同比大降31.48%且毛利率跌至8.65%；9M三季报未拆分产品收入/利润且触发RH04现金流转负(-1.35亿)，归入OBSERVE_DEFER。",
         "quotes": [
             ("annual_2025", 35, "FY25_REV_PRODUCT", "113,705,479.62"),
             ("q3_2026", 1, "9M_MAJOR_FIN", "4,650,855,146.41"),
@@ -184,16 +184,17 @@ COMPANIES = [
         "security_id": "SZ:300353",
         "stock_name": "东土科技",
         "anchor_period": "20260630",
-        "robot_exposure_verdict": "NON_ROBOT_CONTROLLER_AND_RD_ONLY",
-        "commercial_stage_verdict": "RD_OR_CONCEPT",
+        "robot_exposure_verdict": "DIRECT_COMMERCIAL_SMALL_BATCH_UNQUANTIFIED",
+        "commercial_stage_verdict": "SMALL_BATCH_DELIVERY_UNQUANTIFIED_REV",
         "robot_revenue_separately_disclosed": "NO",
-        "fy2025_robot_related_line": "智能控制器145,151,625.42元(14.81%,+117.63%)，但无机器人单列收入，年报p33",
-        "anchor_robot_related_line": "2026H1智能控制器41,020,738.72元(+49.09%,毛利率-7.61pp至32.35%)，半年报p24明确说明增长来自半导体高端设备控制与AI交通服务器；具身智能仍处研发投入期",
+        "fy2025_robot_related_line": "智能控制器145,151,625.42元(14.81%,+117.63%)，无机器人单列收入(纯机器人收入UNKNOWN)，年报p33",
+        "anchor_robot_related_line": "2026H1智能控制器41,020,738.72元(+49.09%,毛利率-7.61pp至32.35%，增长主因半导体设备控制与AI交通服务器，p24)；但半年报p20明确披露智能机器人通用电子架构已完成商业化交付验证，取得千万级订单并实现小批量供货(已确认收入金额UNKNOWN)",
         "s05_risk_summary": "触发RH01+RH06双警报；2026H1总营收-20.78%、扣非巨亏-1.47亿(-44.84%)、OCF -1.08亿",
-        "routing_recommendation": "OBSERVE_DEFER",
-        "one_sentence_summary": "智能控制器主为半导体设备与AI交通信创、非机器人收入，具身智能仍处高额研发期；H1总营收降20.78%、扣非巨亏1.47亿且触发RH01+RH06，归入OBSERVE_DEFER。",
+        "routing_recommendation": "OBSERVE_HOLD",
+        "one_sentence_summary": "半年报p20披露智能机器人通用电子架构已获千万级订单并小批量供货（非纯概念），但已确认机器人收入金额UNKNOWN，且H1总营收-20.78%、扣非巨亏1.47亿、触发RH01+RH06，故由DEFER调为OBSERVE_HOLD暂不进R01。",
         "quotes": [
             ("annual_2025", 33, "FY25_REV_PRODUCT", "145,151,625.42"),
+            ("h1_2026", 20, "H1_ROBOT_COMMERCIAL", "面向国内智能机器人产业链的核心企业取得千万级订单，并已实现小批量供货"),
             ("h1_2026", 24, "H1_REV_PRODUCT", "半导体高端设备控制系统持续批量供货"),
         ],
     },
@@ -203,16 +204,17 @@ COMPANIES = [
         "security_id": "SZ:301598",
         "stock_name": "博科测试",
         "anchor_period": "20260630",
-        "robot_exposure_verdict": "NO_ROBOT_REVENUE",
-        "commercial_stage_verdict": "CONCEPT_OR_EXPLORATION",
+        "robot_exposure_verdict": "ROBOT_TESTING_EQUIP_REV_UNVERIFIED",
+        "commercial_stage_verdict": "PRODUCT_DEVELOPED_REV_UNVERIFIED",
         "robot_revenue_separately_disclosed": "NO",
-        "fy2025_robot_related_line": "伺服液压测试系统解决方案198,070,464.37元(35.20%)+汽车测试试验系统354,576,832.55元(63.02%)，无机器人收入，年报p19",
-        "anchor_robot_related_line": "2026H1伺服液压测试系统122,778,378.48元(+145.45%,毛利率54.74%)；具身机器人仅在行业展望p12提及探索新应用场景，半年报p12/p25",
+        "fy2025_robot_related_line": "伺服液压测试系统解决方案198,070,464.37元(35.20%)+汽车测试试验系统354,576,832.55元(63.02%)，无机器人单列收入，年报p19",
+        "anchor_robot_related_line": "2026H1伺服液压测试系统122,778,378.48元(+145.45%,毛利率54.74%,p25)；半年报p17-18已披露开发出关节模组测试台架/灵巧手与整机性能测试线等具身机器人检测设备，但销售收入未披露(UNKNOWN)",
         "s05_risk_summary": "触发RH04(M08=-0.315，H1 OCF -1,910.76万)",
         "routing_recommendation": "OBSERVE_DEFER",
-        "one_sentence_summary": "主业为汽车测试试验与伺服液压振动测试系统，具身机器人仅停留在行业展望探索阶段、无任何机器人收入，且触发RH04，归入OBSERVE_DEFER。",
+        "one_sentence_summary": "主业为汽车测试与伺服液压测试系统，虽半年报p17-18已开发出关节模组/灵巧手/整机等具身机器人检测设备，但尚无已核实销售收入(UNKNOWN)且触发RH04，维持OBSERVE_DEFER。",
         "quotes": [
             ("annual_2025", 19, "FY25_REV_PRODUCT", "198,070,464.37"),
+            ("h1_2026", 17, "H1_ROBOT_PRODUCT", "机器人检测设备包括关节模组测试台架，机器人零部件测试台以及整机功能测试线"),
             ("h1_2026", 25, "H1_REV_PRODUCT", "122,778,378.48"),
         ],
     },
@@ -309,7 +311,7 @@ def main() -> int:
 
 - **生成时间**：`{FIXED_NOW}` ｜ **知识截止日**：`{KNOWLEDGE_AS_OF}` ｜ **外部积分消耗**：`0`（纯本机 PyMuPDF 官方 PDF 直核）
 - **范围**：由 `TIER_3`（219 家）零积分双维初扫筛出的 `T1a`（5 家分产品表直接含“机器人”）+ `T1b`（5 家分产品表含运控/减速器/视觉/控制器），合计 **10 家**（9 家 H1 锚定 + 1 家 9M 锚定）。
-- **分流结果**：**{len(adv)} 家晋级 `ADVANCE_TO_R01`**（昊志机电、固高科技），**{len(hold)} 家 `OBSERVE_HOLD`**（建科智能、科远智慧、超捷股份、矩子科技），**{len(defer)} 家 `OBSERVE_DEFER`**（萤石网络、赛象科技、东土科技、博科测试）。
+- **分流结果**：**{len(adv)} 家晋级 `ADVANCE_TO_R01`**（昊志机电、固高科技），**{len(hold)} 家 `OBSERVE_HOLD`**（建科智能、科远智慧、超捷股份、矩子科技、东土科技），**{len(defer)} 家 `OBSERVE_DEFER`**（萤石网络、赛象科技、博科测试）。
 
 ## 一、晋级 `ADVANCE_TO_R01` 的 2 家核心标的（均带 `RH04` 现金流警报进入 R01）
 
@@ -318,8 +320,8 @@ def main() -> int:
 
 ## 二、其余 8 家排雷与观察结论
 
-- **`OBSERVE_HOLD`（4 家）**：建科智能（建筑钢筋成型专用机，非工业/人形机器人，且触发 `RH02`）、科远智慧（工业机器人 H1 仅 `3,448 万` 占 `3.18%`，`+3.10%`，触发 `RH04`）、超捷股份（FY25 人形紧固件仅 `173 万` 占 `0.20%`，H1 扣非 `-58.3%`）、矩子科技（PCB/SMT 机器视觉检测，H1 `+8.94%`，触发 `RH04`）。
-- **`OBSERVE_DEFER`（4 家）**：萤石网络（智能服务机器人 FY25 仅占 `1.93%`、`-31.48%`、毛利率 `8.65%`，9M 触发 `RH04`）、赛象科技（机器人 H1 暴跌 `-64.30%` 至 `186 万`，触发 `RH05`）、东土科技（智能控制器实为半导体与 AI 交通信创，H1 扣非巨亏 `-1.47 亿`，`RH01+RH06` 双警报）、博科测试（汽车/伺服液压测试试验台，无机器人收入，触发 `RH04`）。
+- **`OBSERVE_HOLD`（5 家）**：建科智能（建筑钢筋成型专用机，非工业/人形机器人，且触发 `RH02`）、科远智慧（工业机器人 H1 仅 `3,448 万` 占 `3.18%`，`+3.10%`，触发 `RH04`）、超捷股份（FY25 人形紧固件仅 `173 万` 占 `0.20%`，H1 扣非 `-58.3%`）、矩子科技（PCB/SMT 机器视觉检测，H1 `+8.94%`，触发 `RH04`）、**东土科技**（半年报 p.20 披露智能机器人通用电子架构已获千万级订单并小批量供货，但已确认收入金额 `UNKNOWN`，且 H1 总营收 `-20.78%`、扣非巨亏 `-1.47 亿`、`RH01+RH06` 双警报）。
+- **`OBSERVE_DEFER`（3 家）**：萤石网络（智能服务机器人 FY25 仅占 `1.93%`、`-31.48%`、毛利率 `8.65%`，9M 三季报未拆产品且触发 `RH04` OCF `-1.35 亿`）、赛象科技（机器人 H1 暴跌 `-64.30%` 至 `186 万`，触发 `RH05`）、博科测试（汽车/伺服液压测试主业，虽半年报 p.17-18 已开发出关节模组/灵巧手/整机等具身机器人检测设备，但销售收入未核实/`UNKNOWN` 且触发 `RH04`）。
 
 ## 三、放行纪律
 
