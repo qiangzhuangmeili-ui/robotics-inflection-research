@@ -4,8 +4,8 @@
   "active_issue_key": null,
   "executor": null,
   "started_at": "2026-11-30T21:31:00+08:00",
-  "status": "IDLE_FIRST_FULL_LOOP_CLOSED",
-  "claim_note": "R04 (#48, 子卡 #73/#74 共 4 家带限制候选 + 2 家 HOLD) 已于 2026-11-30 通过 Codex R1 干净 worktree 独立验收（ACCEPTED_WITH_LIMITS，commit 22eb981）。首批全池 1,054 家 -> S08 -> R00 -> R01 -> R02 -> R03 -> R04 完整闭环已彻底跑通！单卡锁已释放。",
+  "status": "IDLE_TIER2_3CO_CLOSED_READY_FOR_TIER3",
+  "claim_note": "TIER_2 新晋 3 家（申昊科技/华中数控/瑞鹄模具）已完成 R01(#45, Codex ACCEPTED_WITH_LIMITS, commit 36286a9) -> R03(#47, 瑞鹄模具 Codex R1 ACCEPTED_WITH_LIMITS, commit 4e3e989)：申昊/华中数控在 R01 归入 R03_OBSERVE_OR_DEFER，瑞鹄模具在 R03 裁定 HOLD_UNTIL_QUALITY_OR_SCOPE_CLARIFIED，无新增标的进入 R04（既有 R04 4 家保持不变）。单卡锁空闲，#53 保持 OPEN。",
   "last_completed": {
     "issue_key": "R04",
     "issue_number": 48,
@@ -28,9 +28,9 @@
     "runs/issues/P06/archive_routing.csv": "d26ee51dcde6d9a01aae2b206fabd189fbed96fcfa8c5d870049a173b30dba12",
     "runs/issues/P06/transfer_receipt_schema.json": "09ad3dd66a32fc804fdea5213d5250522392fa30d7d18996bb1b95b2937b2a7f"
   },
-  "next_recommended_issue_number": 45,
-  "next_recommended_issue_key": "R01",
-  "next_recommended_reason": "首批全流程闭环（至 #48 R04）已独立验收完毕。后续可按用户指示推进：将 TIER_2 新晋 3 家（申昊科技/华中数控/瑞鹄模具）并入 R01->R03->R04，或对 TIER_3 219 家执行免费本地 PDF 初扫并生成外派 Prompt。",
+  "next_recommended_issue_number": 44,
+  "next_recommended_issue_key": "R00_TIER3",
+  "next_recommended_reason": "TIER_2 新晋 3 家已通过 R01->R03 独立验收收口（0 家新增入 R04）。下一步建议推进 TIER_3 零积分初扫筛出的 T1a+T1b（10 家分产品表直接命中机器人/核心运控）深核。",
   "open_followups_from_p06": [
     "Drive 无 API 凭据：目录只能 RECORDED_NOT_REVERIFIED、配额 UNKNOWN、VERIFIED 路径未跑通真实闭环。",
     "季度报告字节数 UNMEASURED，容量表留空；P07 至少跑 1 个季度槽。",
@@ -573,7 +573,7 @@
   },
   "self_check_version": "V21",
   "report_to_codex": "runs/issues/S00/errata_20261111_v5/report_to_codex_round24.md",
-  "updated_at": "2026-11-30T21:40:00+08:00",
+  "updated_at": "2026-12-02T09:12:00+08:00",
   "self_check": {
     "version": "V21",
     "canonical": "runs/issues/S00/errata_20261111_v5/review.json#checks",
@@ -1243,5 +1243,30 @@
     "release_sha256_lf": "21b9e5db9c97c0a23b092f94e8196862c49322bf619de467f737fc5d0bcfc74d",
     "handoff_file": "runs/issues/R03/handoff_from_r01_r02_20261127.md",
     "handoff_sha256_lf": "77e946625c12c5d3fb713d5d0e90fd6b890da19973d8d26f8ac3c5129fb26a43"
+  },
+  "r01_tier2_3co_acceptance": {
+    "issue_key": "R01_TIER2_3CO",
+    "parent_issue_number": 45,
+    "decision": "ACCEPTED_WITH_LIMITS",
+    "reviewed_commit": "36286a9760adadc7e4cf2cbf80fa87a94c24abe7",
+    "acceptance_file": "runs/issues/R01/tier2_3co/acceptance_r01_t2_20261202.json",
+    "r03_priority_a": [
+      "SZ:002997"
+    ],
+    "r03_observe_or_defer": [
+      "SZ:300853",
+      "SZ:300161"
+    ]
+  },
+  "r03_tier2_1co_acceptance": {
+    "issue_key": "R03_TIER2_1CO",
+    "parent_issue_number": 47,
+    "decision": "ACCEPTED_WITH_LIMITS",
+    "reviewed_commit": "4e3e98986e58a26f0702a209eb155e458d9adc68",
+    "acceptance_file": "runs/issues/R03/tier2_1co/acceptance_r03_t2_20261202.json",
+    "ready_for_r04": [],
+    "held_out": [
+      "SZ:002997"
+    ]
   }
 }
