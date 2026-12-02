@@ -1,0 +1,49 @@
+{
+  "artifact": "R04_T3_MARKET_PRICE_SNAPSHOT",
+  "price_as_of_date": "2026-10-23",
+  "knowledge_as_of": "2026-10-25",
+  "price_basis": "unadjusted_close_cny",
+  "data_source": "Tencent Finance fqkline unadjusted daily close (web.ifzq.gtimg.cn)",
+  "notes": "All 3 TIER_3 R04 companies use exact same-day 2026-10-23 unadjusted A-share close price, aligned with the 4 TIER_1 R04 companies. For SZ:300748 (A+H dual-listed), hk06680 2026-10-23 close (14.43 HKD) is recorded as reference metadata only; valuation_scenarios.csv uses uniform A-share total-equity convention (A close * 2026-06-30 balance sheet total shares) with explicit A+H discount disclosure.",
+  "securities": {
+    "SZ:300503": {
+      "stock_name": "昊志机电",
+      "exchange_symbol": "sz300503",
+      "date": "2026-10-23",
+      "open": 53.04,
+      "close": 62.30,
+      "high": 63.23,
+      "low": 53.04,
+      "volume_lots": 315899.0
+    },
+    "SZ:301510": {
+      "stock_name": "固高科技",
+      "exchange_symbol": "sz301510",
+      "date": "2026-10-23",
+      "open": 24.82,
+      "close": 27.70,
+      "high": 27.89,
+      "low": 24.16,
+      "volume_lots": 153944.0
+    },
+    "SZ:300748": {
+      "stock_name": "金力永磁",
+      "exchange_symbol": "sz300748",
+      "date": "2026-10-23",
+      "open": 24.68,
+      "close": 25.67,
+      "high": 25.87,
+      "low": 24.30,
+      "volume_lots": 264047.0,
+      "ah_reference_hk": {
+        "exchange_symbol": "hk06680",
+        "date": "2026-10-23",
+        "close_hkd": 14.43,
+        "h1_a_shares": 1140825581,
+        "h1_h_shares": 234763716,
+        "h1_total_shares": 1375589297,
+        "post_h1_20260807_total_shares": 1381970097
+      }
+    }
+  }
+}
