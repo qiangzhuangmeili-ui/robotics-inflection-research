@@ -52,35 +52,44 @@ def main() -> int:
 
     # V01: Exact 1 company matching R01_TIER2_3CO R03_PRIORITY_A & upstream acceptances
     r01_pa = [c["security_id"] for c in r01_attr["companies"] if c["r03_priority_bucket"] == "R03_PRIORITY_A"]
+    req_case_cols = {
+        "security_id", "stock_name", "anchor_period", "r02_topic_id", "knowledge_as_of",
+        "product_line_separation", "two_period_comparable_facts", "alternative_explanations",
+        "falsifiers", "evidence_gaps", "inflection_verdict", "r04_valuation_readiness",
+    }
+    cols_ok = bool(cases) and req_case_cols.issubset(cases[0].keys()) and bool(disp) and "security_id" in disp[0]
     v01_ok = (
-        r01_acc.get("decision") == "ACCEPTED_WITH_LIMITS"
+        cols_ok
+        and r01_acc.get("decision") == "ACCEPTED_WITH_LIMITS"
         and r02_acc.get("decision") == "ACCEPTED_WITH_LIMITS"
         and r01_pa == ["SZ:002997"]
-        and [r["security_id"] for r in disp] == ["SZ:002997"]
-        and [r["security_id"] for r in cases] == ["SZ:002997"]
+        and [r.get("security_id") for r in disp] == ["SZ:002997"]
+        and [r.get("security_id") for r in cases] == ["SZ:002997"]
     )
-    check("V01", "名单与 R01_TIER2_3CO 独立验收 R03_PRIORITY_A（瑞鹄模具）100% 一致", v01_ok, f"r01_pa={r01_pa}")
+    check("V01", "名单与 R01_TIER2_3CO 独立验收 R03_PRIORITY_A（瑞鹄模具）100% 一致", v01_ok, f"cols_ok={cols_ok} r01_pa={r01_pa}")
 
     # V02: 9M anchor & knowledge_as_of
-    c0 = cases[0]
-    v02_ok = c0["anchor_period"] == "20260930" and c0["knowledge_as_of"] == "2026-10-25" and c0["r02_topic_id"] == "R02_T02"
+    c0 = cases[0] if cases else {}
+    v02_ok = c0.get("anchor_period") == "20260930" and c0.get("knowledge_as_of") == "2026-10-25" and c0.get("r02_topic_id") == "R02_T02"
     check("V02", "9M 独立锚定(20260930)、知识截止日 2026-10-25、R02_T02 对照一致", v02_ok,
-          f"anc={c0['anchor_period']} asof={c0['knowledge_as_of']} topic={c0['r02_topic_id']}")
+          f"anc={c0.get('anchor_period')} asof={c0.get('knowledge_as_of')} topic={c0.get('r02_topic_id')}")
 
     # V03: Anti-pollution & counter-evidence completeness
     v03_ok = (
-        "UNKNOWN" in c0["product_line_separation"]
-        and "未产生重大影响" in c0["product_line_separation"]
-        and "F1：" in c0["falsifiers"] and "F2：" in c0["falsifiers"]
-        and "G1：" in c0["evidence_gaps"]
-        and "-20.94%" in c0["two_period_comparable_facts"]
-        and "奇瑞" in c0["alternative_explanations"]
+        "UNKNOWN" in c0.get("product_line_separation", "")
+        and "未产生重大影响" in c0.get("product_line_separation", "")
+        and "2026-09-17" in c0.get("product_line_separation", "")
+        and "F1：" in c0.get("falsifiers", "") and "F2：" in c0.get("falsifiers", "")
+        and "G1：" in c0.get("evidence_gaps", "")
+        and "-20.94%" in c0.get("two_period_comparable_facts", "")
+        and "50.49%" in c0.get("alternative_explanations", "")
+        and "48.13%" in c0.get("alternative_explanations", "")
     )
-    check("V03", "产品线分离、反方解释、可推翻信号与证据缺口完整落地", v03_ok, "missing required counter-evidence elements")
+    check("V03", "产品线分离、2026-09-17披露、反方解释、可推翻信号与证据缺口完整落地", v03_ok, "missing required counter-evidence elements")
 
     # V04: HOLD routing consistency
-    ready_cnt = sum(1 for r in cases if r["r04_valuation_readiness"] == "READY_FOR_SCENARIO_VALUATION_WITH_LIMITS")
-    hold_cnt = sum(1 for r in cases if r["r04_valuation_readiness"] == "HOLD_UNTIL_QUALITY_OR_SCOPE_CLARIFIED")
+    ready_cnt = sum(1 for r in cases if r.get("r04_valuation_readiness") == "READY_FOR_SCENARIO_VALUATION_WITH_LIMITS")
+    hold_cnt = sum(1 for r in cases if r.get("r04_valuation_readiness") == "HOLD_UNTIL_QUALITY_OR_SCOPE_CLARIFIED")
     v04_ok = (
         ready_cnt == 0 and hold_cnt == 1
         and review["ready_for_r04"] == ready_cnt
