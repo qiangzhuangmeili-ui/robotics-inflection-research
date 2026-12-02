@@ -1,0 +1,23 @@
+{
+  "issue_key": "R01_TIER3_3CO",
+  "parent_issue_number": 45,
+  "scope": "Financial attribution & robot revenue scope audit for 3 TIER_3 companies promoted from R00 TIER_3 independent acceptances (SZ:300503 昊志机电, SZ:301510 固高科技, SZ:300748 金力永磁).",
+  "approved_by": "USER",
+  "approved_at": "2026-12-02T13:34:10+08:00",
+  "knowledge_as_of": "2026-10-25",
+  "upstream_acceptances": [
+    "runs/issues/R00/tier3_t1/acceptance_r00_t3_t1_20261202.json",
+    "runs/issues/R00/tier3_t2a/acceptance_r00_t3_t2a_20261202.json"
+  ],
+  "companies": [
+    {"security_id": "SZ:300503", "stock_name": "昊志机电", "anchor_period": "20260630", "r00_source": "R00_TIER3_T1"},
+    {"security_id": "SZ:301510", "stock_name": "固高科技", "anchor_period": "20260630", "r00_source": "R00_TIER3_T1"},
+    {"security_id": "SZ:300748", "stock_name": "金力永磁", "anchor_period": "20260630", "r00_source": "R00_TIER3_T2A_TOP10"}
+  ],
+  "codex_sandbox_authorized": "danger-full-access",
+  "guardrails": {
+    "do_not_modify_accepted_tier1_or_tier2_r01": true,
+    "issue_53_remains_open": true,
+    "no_auto_doubao_cli": true
+  }
+}
