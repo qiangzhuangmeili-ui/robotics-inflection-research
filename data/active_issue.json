@@ -4,8 +4,8 @@
   "active_issue_key": null,
   "executor": null,
   "started_at": "2026-11-30T21:31:00+08:00",
-  "status": "IDLE_R00_TIER3_T1_ACCEPTED",
-  "claim_note": "R00 TIER_3 首批 10 家（T1a 5 + T1b 5）本机直核已通过 Codex R1 干净 worktree 独立验收（ACCEPTED_WITH_LIMITS，commit aa1ef9a，22/22 引文 PDF 物理页实证命中）：2 家晋级 ADVANCE_TO_R01（SZ:300503 昊志机电、SZ:301510 固高科技，均带 RH04 现金流风险）、5 家 OBSERVE_HOLD、3 家 OBSERVE_DEFER。单卡锁空闲，#53 保持 OPEN。",
+  "status": "IDLE_R00_TIER3_TOP20_ACCEPTED",
+  "claim_note": "R00 TIER_3 精华 20 家（T1 10 家 commit aa1ef9a + T2a 前 10 家 commit 463c84e）已全部通过 Codex 干净 worktree 独立验收（ACCEPTED_WITH_LIMITS）：累计新晋 3 家 ADVANCE_TO_R01（SZ:300503 昊志机电、SZ:301510 固高科技、SZ:300748 金力永磁），14 家 OBSERVE_HOLD，3 家 OBSERVE_DEFER。单卡锁空闲，#53 保持 OPEN。",
   "last_completed": {
     "issue_key": "R04",
     "issue_number": 48,
@@ -29,8 +29,8 @@
     "runs/issues/P06/transfer_receipt_schema.json": "09ad3dd66a32fc804fdea5213d5250522392fa30d7d18996bb1b95b2937b2a7f"
   },
   "next_recommended_issue_number": 45,
-  "next_recommended_issue_key": "R01_TIER3_2CO",
-  "next_recommended_reason": "可立即将 TIER_3 新晋 2 家核心标的（昊志机电、固高科技）并入 R01->R03->R04，或继续排查 TIER_3 T2a（29 家）精选标的。",
+  "next_recommended_issue_key": "R01_TIER3_3CO",
+  "next_recommended_reason": "TIER_3 精华 20 家已收割出 3 家高确定性 R01 候选（昊志机电、固高科技、金力永磁）。建议立即将这 3 家并入 R01->R03->R04 闭环，与既有 4 家核心标的同尺比价。",
   "open_followups_from_p06": [
     "Drive 无 API 凭据：目录只能 RECORDED_NOT_REVERIFIED、配额 UNKNOWN、VERIFIED 路径未跑通真实闭环。",
     "季度报告字节数 UNMEASURED，容量表留空；P07 至少跑 1 个季度槽。",
@@ -573,7 +573,7 @@
   },
   "self_check_version": "V21",
   "report_to_codex": "runs/issues/S00/errata_20261111_v5/report_to_codex_round24.md",
-  "updated_at": "2026-12-02T13:13:00+08:00",
+  "updated_at": "2026-12-02T13:31:30+08:00",
   "self_check": {
     "version": "V21",
     "canonical": "runs/issues/S00/errata_20261111_v5/review.json#checks",
@@ -1291,5 +1291,17 @@
       "SZ:002337",
       "SZ:301598"
     ]
+  },
+  "r00_tier3_t2a_acceptance": {
+    "issue_key": "R00_TIER3_T2A_TOP10",
+    "parent_issue_number": 44,
+    "decision": "ACCEPTED_WITH_LIMITS",
+    "reviewed_commit": "463c84e9325b164b3110e12e8b8554b35dd09459",
+    "acceptance_file": "runs/issues/R00/tier3_t2a/acceptance_r00_t3_t2a_20261202.json",
+    "advance_to_r01": [
+      "SZ:300748"
+    ],
+    "observe_hold_count": 9,
+    "observe_defer_count": 0
   }
 }
