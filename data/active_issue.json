@@ -4,18 +4,18 @@
   "active_issue_key": null,
   "executor": null,
   "started_at": "2026-11-30T21:31:00+08:00",
-  "status": "IDLE_R04_TIER3_3CO_ACCEPTED",
-  "claim_note": "TIER_3 精华 20 家新晋的 3 家公司（SZ:300503 昊志机电、SZ:301510 固高科技、SZ:300748 金力永磁）已全部完成 R01 -> R03 -> R04 主线闭环并通过 Codex 干净 worktree 独立验收（ACCEPTED_WITH_LIMITS），与首批 TIER_1 4 家核心标的组成 7 家 2026-10-23 同日情景估值比价池。剩余 T2a 19 家外派 AI 提示词包已生成待用户回传。单卡锁空闲，#53 保持 OPEN。",
+  "status": "IDLE_TIER3_TOP39_AND_7CO_R04_CLOSED",
+  "claim_note": "TIER_3 精华 39 家（T1 10 家 + T2a 29 家）已全部完成本机 PDF 逐字核验与 Codex 独立验收（ACCEPTED_WITH_LIMITS）：累计筛出 4 家 ADVANCE_TO_R01，其中 3 家（昊志机电、固高科技、金力永磁）已完成 R01->R03->R04 闭环，与 TIER_1 4 家组成 7 家 2026-10-23 同日情景估值比价池；第 4 家蓝思科技（SZ:300433）已完成 R01 归因独立验收，因 H1 扣非 -70.45% / RH06 触发 / 集团合并纯机器人收入 UNKNOWN 归入 R03_OBSERVE_OR_DEFER（暂不推进 R03/R04）。单卡锁空闲，#53 保持 OPEN。",
   "last_completed": {
-    "issue_key": "R04_TIER3_3CO",
-    "issue_number": 48,
+    "issue_key": "R01_TIER3_LANSI",
+    "issue_number": 45,
     "decision": "ACCEPTED_WITH_LIMITS",
-    "review_file": "runs/issues/R04/tier3_3co/acceptance_r04_t3_20261202.json",
+    "review_file": "runs/issues/R01/tier3_lansi/acceptance_r01_lansi_20261202.json",
     "reviewer": "Codex (gpt-6.2-sol low, danger-full-access)",
-    "reviewed_commit": "619d8e3e62dbcd2f07c69c4a95e784797c2920bf",
-    "evaluated_companies": 3,
-    "total_r04_closed_companies": 7,
-    "price_as_of_date": "2026-10-23"
+    "reviewed_commit": "2e84a65cef0c79f5116c7b432c1621fdcf1dcb10",
+    "r03_priority_a": 0,
+    "r03_observe_or_defer": 1,
+    "total_r04_closed_companies": 7
   },
   "input_baseline_after_p06": {
     "PROJECT_STATE.json": "updated_by_p06",
@@ -25,8 +25,8 @@
     "runs/issues/P06/transfer_receipt_schema.json": "09ad3dd66a32fc804fdea5213d5250522392fa30d7d18996bb1b95b2937b2a7f"
   },
   "next_recommended_issue_number": 44,
-  "next_recommended_issue_key": "R00_TIER3_T2A_REM19",
-  "next_recommended_reason": "7 家核心标的（TIER_1 4 家 + TIER_3 新晋 3 家）已完成 R04 同日情景估值闭环。下一步可接收用户回传的剩余 T2a 19 家外派 AI 证据结果进行本机 PDF 原文复核与验收，或按需下探 T2b 26 家。",
+  "next_recommended_issue_key": "R00_TIER3_T2B_OPTIONAL",
+  "next_recommended_reason": "TIER_1 18 家 + TIER_2 40 家 + TIER_3 精华 39 家（合计 97 家高优公司）已全部独立验收收口，7 家核心标的完成 R04 同日比价闭环。下一步可按需下探 TIER_3 T2b（26 家）或转入 7 家核心标的 + HOLD 高优池（坤博精工/翔楼新材/南山智尚/蓝思科技）的财报持续跟踪。",
   "open_followups_from_p06": [
     "Drive 无 API 凭据：目录只能 RECORDED_NOT_REVERIFIED、配额 UNKNOWN、VERIFIED 路径未跑通真实闭环。",
     "季度报告字节数 UNMEASURED，容量表留空；P07 至少跑 1 个季度槽。",
@@ -1310,5 +1310,10 @@
     "r03_acceptance": "runs/issues/R03/tier3_3co/acceptance_r03_t3_20261202.json",
     "r04_acceptance": "runs/issues/R04/tier3_3co/acceptance_r04_t3_20261202.json",
     "price_as_of_date": "2026-10-23"
+  },
+  "tier3_t2a_rem19_and_lansi_closure": {
+    "r00_t2a_rem19_acceptance": "runs/issues/R00/tier3_t2a_rem19/acceptance_r00_t3_t2a_rem19_20261202.json",
+    "r01_lansi_acceptance": "runs/issues/R01/tier3_lansi/acceptance_r01_lansi_20261202.json",
+    "lansi_routing": "R03_OBSERVE_OR_DEFER"
   }
 }
