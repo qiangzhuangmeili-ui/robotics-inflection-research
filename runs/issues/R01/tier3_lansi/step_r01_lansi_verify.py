@@ -68,10 +68,11 @@ def main() -> int:
           not s05_mismatches and fm["rh_triggered"] == s05_dec["rh_triggered"] == "RH06" and fm["rh_pending"] == s05_dec["rh_pending"] == "RH02",
           f"mismatches={s05_mismatches}")
 
-    check("V03", "锚定期 20260630、知识截止日 2026-10-25、H1 机器人收入严守 UNKNOWN",
+    check("V03", "锚定期 20260630、知识截止日 2026-10-25、补录 H1 子公司营收 7.62 亿且纯机器人严守 UNKNOWN",
           disp[0]["anchor_period"] == "20260630" and disp[0]["knowledge_as_of"] == "2026-10-25"
-          and scope[0]["h1_2026_robot_rev_cny"] == "UNKNOWN" and scope[0]["h1_2026_pure_robot_rev_cny"] == "UNKNOWN",
-          "anchor_and_unknown_ok")
+          and scope[0]["h1_2026_robot_rev_cny"] == "761747665.42_SUBSIDIARY_MIXED"
+          and scope[0]["h1_2026_pure_robot_rev_cny"] == "UNKNOWN",
+          "anchor_subsidiary_and_unknown_ok")
 
     check("V04", "分流裁决(R03_OBSERVE_OR_DEFER=1, R03_PRIORITY_A=0)跨表与 review.json 一致",
           disp[0]["r03_priority_bucket"] == "R03_OBSERVE_OR_DEFER"
