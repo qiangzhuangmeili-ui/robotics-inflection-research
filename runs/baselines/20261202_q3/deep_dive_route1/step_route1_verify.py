@@ -146,6 +146,11 @@ def main() -> int:
     rep_txt = (OUT_DIR / "ROUTE1_REPORT.md").read_text(encoding="utf-8")
     v03_ok = (
         all(r["huandong_standalone_np_cny"] == "UNKNOWN" for r in hd)
+        and all(
+            r["combo_le1y_reserve_rate_pct"] == "UNKNOWN"
+            for r in ar
+            if r["period"] in ("9M_2026", "Q3_2026_STANDALONE")
+        )
         and all(r["record_nature"] == "FACT_PLUS_RESEARCH_JUDGMENT" for r in findings)
         and "UNKNOWN" in rep_txt
         and "立案告知书" in rep_txt
