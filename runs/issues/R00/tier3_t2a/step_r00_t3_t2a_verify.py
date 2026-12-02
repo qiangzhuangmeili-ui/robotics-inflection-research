@@ -116,8 +116,8 @@ def main() -> int:
         needle = re.sub(r"\s+", "", excerpt)
         if not needle or needle not in txt:
             quote_miss.append(f"{q.get('quote_id')}:p.{pno}:{excerpt}")
-    v04_ok = len(quotes) == 20 and not pdf_missing and not quote_miss
-    check("V04", "20/20 引文在盘官方 PDF 物理页逐字实证命中(缺原件强制 FAIL)", v04_ok,
+    v04_ok = len(quotes) == 23 and not pdf_missing and not quote_miss
+    check("V04", "23/23 引文在盘官方 PDF 物理页逐字实证命中(缺原件强制 FAIL)", v04_ok,
           f"n={len(quotes)} missing={pdf_missing} miss={quote_miss}")
 
     in_bad, deliv_bad, crlf_bad, bom_bad = [], [], [], []
