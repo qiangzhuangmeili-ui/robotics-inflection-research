@@ -1,16 +1,16 @@
 assumption_id,security_id,stock_name,fact_or_assumption,parameter_name,bear_value,base_value,bull_value,unit,source_or_basis,r03_constraint_check,sensitivity_impact
 T3A01,SZ:300503,昊志机电,FACT,same_day_close_price,62.30,62.30,62.30,CNY/share,Tencent fqkline unadjusted close on 2026-10-23,SAME_DAY_ALL_3_MATCH_TIER1,计算总市值基准
-T3A02,SZ:300503,昊志机电,FACT,total_shares,308226785,308226785,308226785,shares,DOC-526AAF546AFEBA1A (2026H1 p60 资产负债表股本),PDF_BALANCE_SHEET_VERIFIED,计算总市值基准
+T3A02,SZ:300503,昊志机电,FACT,total_shares,308226785,308226785,308226785,shares,"DOC-526AAF546AFEBA1A (2026H1 p60 资产负债表期末总股本，统一采用2026-10-23收盘价×H1期末总股本口径；注：期后2026-08-26新增股份上市后总股本变更为310,688,746股，+0.80%)",PDF_BALANCE_SHEET_VERIFIED,计算总市值基准
 T3A03,SZ:300503,昊志机电,FACT,fy2025_deducted_np_actual,89367686.87,89367686.87,89367686.87,CNY,DOC-6D90B7996578185B (2025年报 p9),OFFICIAL_ANNUAL_REPORT_FACT,静态扣非PE分母
 T3A04,SZ:300503,昊志机电,SCENARIO_ASSUMPTION,fy2026e_group_revenue_scenario,2050000000.00,2350000000.00,2600000000.00,CNY,基于20260630已披露集团/混合分部实绩设定悲观/基准/乐观情景，非官方业绩指引,NO_PURE_ROBOT_FABRICATION,决定隐含PS及利润规模上限
 T3A05,SZ:300503,昊志机电,SCENARIO_ASSUMPTION,fy2026e_deducted_np_scenario,320000000.00,420000000.00,500000000.00,CNY,结合R03反证与毛利/费用/现金流约束设定三档情景，严禁按规划产能或未披露订单折算,RH04已触发(M08=0.222)下的强制边界：仅限按集团总量建悲/基/乐扣非情景，显式纳入主轴周期回落与营运资金占款风险；在全年M08>=0.5及年报单列机,决定2026E隐含扣非PE敏感性区间
 T3A06,SZ:301510,固高科技,FACT,same_day_close_price,27.70,27.70,27.70,CNY/share,Tencent fqkline unadjusted close on 2026-10-23,SAME_DAY_ALL_3_MATCH_TIER1,计算总市值基准
-T3A07,SZ:301510,固高科技,FACT,total_shares,400010000,400010000,400010000,shares,DOC-200BF750C8A6F81C (2026H1 p49 资产负债表股本),PDF_BALANCE_SHEET_VERIFIED,计算总市值基准
+T3A07,SZ:301510,固高科技,FACT,total_shares,400010000,400010000,400010000,shares,"DOC-200BF750C8A6F81C (2026H1 p49 资产负债表期末总股本，统一采用2026-10-23收盘价×H1期末总股本口径；注：期后两次行权后2026-09-24总股本增至404,422,880股，+1.10%)",PDF_BALANCE_SHEET_VERIFIED,计算总市值基准
 T3A08,SZ:301510,固高科技,FACT,fy2025_deducted_np_actual,55081099.81,55081099.81,55081099.81,CNY,DOC-15E7B10078D8845B (2025年报 p7),OFFICIAL_ANNUAL_REPORT_FACT,静态扣非PE分母
 T3A09,SZ:301510,固高科技,SCENARIO_ASSUMPTION,fy2026e_group_revenue_scenario,720000000.00,820000000.00,920000000.00,CNY,基于20260630已披露集团/混合分部实绩设定悲观/基准/乐观情景，非官方业绩指引,NO_PURE_ROBOT_FABRICATION,决定隐含PS及利润规模上限
 T3A10,SZ:301510,固高科技,SCENARIO_ASSUMPTION,fy2026e_deducted_np_scenario,120000000.00,155000000.00,190000000.00,CNY,结合R03反证与毛利/费用/现金流约束设定三档情景，严禁按规划产能或未披露订单折算,RH04已触发(M08=-0.010、OCF转负)下的强制边界：仅限按集团总量建悲/基/乐扣非情景，显式纳入应收占款与核心部件毛利率波动；在全年M08>=0.5,决定2026E隐含扣非PE敏感性区间
 T3A11,SZ:300748,金力永磁,FACT,same_day_close_price,25.67,25.67,25.67,CNY/share,Tencent fqkline unadjusted close on 2026-10-23,SAME_DAY_ALL_3_MATCH_TIER1,计算总市值基准
-T3A12,SZ:300748,金力永磁,FACT,total_shares,1375589297,1375589297,1375589297,shares,"DOC-D8C9FB4810FF707C (2026H1 p37/p45 资产负债表总股本，含A股1,140,825,581股[82.93%]+H股234,763,716股[17.07%]；注：期后2026-08-07 H股配发及回购注销后总股本变更为1,381,970,097股，+0.46%)",PDF_BALANCE_SHEET_VERIFIED,计算总市值基准
+T3A12,SZ:300748,金力永磁,FACT,total_shares,1375589297,1375589297,1375589297,shares,"DOC-D8C9FB4810FF707C (2026H1 p37/p45 资产负债表期末总股本，含A股1,140,825,581股[82.93%]+H股234,763,716股[17.07%]，统一采用2026-10-23 A股收盘价×H1期末总股本口径；注：期后2026-08-07 H股配发及回购注销后总股本为1,381,970,097股[+0.46%]，2026-10-23翌日披露报表注销813,600股H股后为1,381,156,497股[+0.40%])",PDF_BALANCE_SHEET_VERIFIED,计算总市值基准
 T3A13,SZ:300748,金力永磁,FACT,fy2025_deducted_np_actual,619729594.23,619729594.23,619729594.23,CNY,DOC-E7BA08ABDEDD1D87 (2025年报 p8),OFFICIAL_ANNUAL_REPORT_FACT,静态扣非PE分母
 T3A14,SZ:300748,金力永磁,SCENARIO_ASSUMPTION,fy2026e_group_revenue_scenario,8800000000.00,9600000000.00,10500000000.00,CNY,基于20260630已披露集团/混合分部实绩设定悲观/基准/乐观情景，非官方业绩指引,NO_PURE_ROBOT_FABRICATION,决定隐含PS及利润规模上限
 T3A15,SZ:300748,金力永磁,SCENARIO_ASSUMPTION,fy2026e_deducted_np_scenario,680000000.00,820000000.00,980000000.00,CNY,结合R03反证与毛利/费用/现金流约束设定三档情景，严禁按规划产能或未披露订单折算,可用情景：对照双环传动范式按集团总量建悲/基/乐扣非情景，显式纳入稀土价格与新能源车主业周期波动；待证/禁入假设：纯具身转子收入UNKNOWN且混合占比仅5.6,决定2026E隐含扣非PE敏感性区间
