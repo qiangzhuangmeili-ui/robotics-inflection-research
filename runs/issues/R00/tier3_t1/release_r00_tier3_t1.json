@@ -1,0 +1,27 @@
+{
+  "issue_key": "R00_TIER3_T1",
+  "parent_issue_number": 44,
+  "scope": "Direct local PDF business verification for TIER_3 T1a (5 companies) + T1b (5 companies), total 10 companies screened from zero-credit PyMuPDF dual-dimension prescan.",
+  "approved_by": "USER",
+  "approved_at": "2026-12-02T13:00:43+08:00",
+  "knowledge_as_of": "2026-10-25",
+  "upstream_s08_acceptance": "runs/issues/S08/acceptance_s08_20261126.json",
+  "batches": [
+    {
+      "batch_id": "R00_T3_BATCH_01",
+      "prescan_group": "T1a_REV_DIRECT_ROBOT",
+      "companies": ["SZ:300823", "SH:688475", "SZ:002380", "SZ:002337", "SZ:301005"]
+    },
+    {
+      "batch_id": "R00_T3_BATCH_02",
+      "prescan_group": "T1b_REV_CORE_COMP",
+      "companies": ["SZ:300503", "SZ:301510", "SZ:300802", "SZ:300353", "SZ:301598"]
+    }
+  ],
+  "codex_sandbox_authorized": "danger-full-access",
+  "guardrails": {
+    "no_auto_doubao_cli": true,
+    "issue_53_remains_open": true,
+    "do_not_modify_accepted_tier1_or_tier2": true
+  }
+}
