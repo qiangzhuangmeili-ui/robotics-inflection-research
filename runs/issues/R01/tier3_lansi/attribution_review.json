@@ -1,0 +1,85 @@
+{
+  "issue_key": "R01_TIER3_LANSI",
+  "parent_issue_number": 45,
+  "generated_at": "2026-12-02T19:05:00+08:00",
+  "knowledge_as_of": "2026-10-25",
+  "company_count": 1,
+  "anchor_split": {
+    "H1_20260630": 1,
+    "9M_20260930": 0
+  },
+  "routing_summary": {
+    "R03_PRIORITY_A": 0,
+    "R03_OBSERVE_OR_DEFER": 1
+  },
+  "companies": [
+    {
+      "security_id": "SZ:300433",
+      "stock_name": "蓝思科技",
+      "anchor_period": "20260630",
+      "r00_source": "R00_TIER3_T2A_REM19",
+      "revenue_scope_tier": "SUBSIDIARY_FY25_DISCLOSED_H1_UNKNOWN",
+      "financial_metrics_from_s02_s05": {
+        "surviving_dimensions": "GROWTH;MARGIN",
+        "rh_triggered": "RH06",
+        "rh_pending": "RH02",
+        "s05_quality_flags": {
+          "M04": {
+            "rh": "RH05",
+            "metric_status": "OK",
+            "metric_value": "2.205919",
+            "metric_unit": "pp",
+            "rh_status": "NOT_TRIGGERED",
+            "reason": "毛利率两期齐备"
+          },
+          "M08": {
+            "rh": "RH04",
+            "metric_status": "OK",
+            "metric_value": "3.486802",
+            "metric_unit": "ratio",
+            "rh_status": "NOT_TRIGGERED",
+            "reason": "当期归母净利润为正且高于零基数下限"
+          },
+          "M10": {
+            "rh": "RH01",
+            "metric_status": "OK",
+            "metric_value": "9.554419",
+            "metric_unit": "days",
+            "rh_status": "NOT_TRIGGERED",
+            "reason": "应收与营业收入两期齐备"
+          },
+          "M11": {
+            "rh": "RH02",
+            "metric_status": "UNKNOWN_CA_BLANK",
+            "metric_value": "",
+            "metric_unit": "days",
+            "rh_status": "PENDING_APPLICABILITY",
+            "reason": "合同资产当期状态为 REPORTED_BLANK，无原文金额，按 J1 保留未知，不补零、不推定"
+          },
+          "M12": {
+            "rh": "RH03",
+            "metric_status": "BOTH_BLANK_NO_USABLE_AMOUNT",
+            "metric_value": "",
+            "metric_unit": "pp",
+            "rh_status": "NOT_APPLICABLE",
+            "reason": "两期均无可采用金额（t=REPORTED_BLANK / t-1y=REPORTED_BLANK）；这是覆盖状态，不代表报表已证明零值或无合同资产"
+          }
+        }
+      },
+      "attribution": {
+        "revenue_attribution": "2026H1集团营收288.66亿(-12.42%)下滑，主因占比77.54%的智能手机与电脑类营收同比下降17.67%；FY25机器人子公司超10亿元仅占集团约1.34%，2026H1机器人金额UNKNOWN，无法对冲消费电子主业下行",
+        "margin_attribution": "2026H1合并毛利率16.43%(S05 M04=+2.21pp，RH05未触发)，但含机器人等新兴终端的“其他智能终端”分部毛利率仅7.51%(-0.64pp)，且存在大额存货资产减值-4.37亿元",
+        "recurring_profit_attribution": "RH06显著触发：2026H1归母净利5.77亿(-49.52%)，扣非净利仅2.78亿(-70.45%)，非经常性损益2.99亿占归母51.84%（含政府补助2.37亿及衍生品投资收益1.19亿），核心盈利大幅承压",
+        "cash_flow_attribution": "2026H1经营现金流20.11亿(-53.50%)，因归母基数骤降使M08=3.487(RH04未触发)，但现金流绝对额同比腰斩；保留上游RH02待判状态"
+      },
+      "leading_indicators_check": {
+        "contract_liabilities": "2026H1期末合并合同负债36,149,718.85元（较期初29,505,771.39元+22.52%，半年报p66），未拆分机器人占比",
+        "backlog_orders": "UNKNOWN（2025年报与2026半年报未披露机器人量化在手订单金额，不填0）",
+        "cip_robot_capacity": "2026H1期末合并在建工程2,730,901,089.71元（较期初897.61M +204.24%，半年报p66），未单列长沙永安/泰国机器人园区金额"
+      },
+      "attribution_verdict": "NON_ROBOT_MAIN_DRAG_AND_TINY_OEM_SHARE",
+      "r03_priority_bucket": "R03_OBSERVE_OR_DEFER",
+      "r03_watch_points": "暂不推进R03/R04（归入R03_OBSERVE_OR_DEFER）：集团H1营收-12.42%、扣非-70.45%、触发RH06(非经常性占51.84%)，且机器人仅占FY25总营收约1.34%、H1金额UNKNOWN、以OEM/ODM代工为主；待后续财报单列机器人分部收入/毛利率且集团扣非企稳后复审。"
+    }
+  ]
+}
